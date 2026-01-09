@@ -1,3 +1,4 @@
+import 'package:example/gold_page.dart';
 import 'package:example/pokemon.dart';
 import 'package:flutter/material.dart';
 
@@ -98,7 +99,13 @@ class _MyHomePageState extends State<MyHomePage> {
                   Navigator.push(context, MaterialPageRoute(builder: (_)=>Pokemon()));
                 },
                 title: Text('宝可梦'),
-              )
+              ),
+            ListTile(
+                onTap: (){
+                  Navigator.push(context, MaterialPageRoute(builder: (_)=>GoldPage()));
+                },
+                title: Text('黄金'),
+              ),
           ],
         ),
       ),
